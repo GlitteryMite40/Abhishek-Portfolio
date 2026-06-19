@@ -8,12 +8,14 @@ const Page2 = () => {
     { data: "I am focused on combining hardware and software to develop integrated systems that solve practical, real-world problems." }
   ];
   return (
-    <div className='bg-black w-full h-screen flex flex-col items-center justify-start gap-30  text-white pt-20'>
-      <span className='text-5xl flex ps-18 font-bold bg-black pt-10 w-350'>About Me</span>
-      <div className='flex flex-col items-center justify-evenly gap-10 w-350'>
-      {content.map(function(elem,idx){
-        return <div key={idx}><Box data={elem.data}/></div>
-      })}
+    <div className='bg-black w-full min-h-screen flex flex-col items-center justify-start text-white pt-24 pb-12 px-6 sm:px-12 lg:px-24'>
+      <div className='w-full max-w-4xl'>
+        <h2 className='text-4xl sm:text-5xl font-bold mb-10 text-left w-full'>About Me</h2>
+      </div>
+      <div className='flex flex-col items-center gap-6 sm:gap-8 w-full max-w-4xl'>
+        {content.map(function(elem,idx){
+          return <div key={idx} className="w-full"><Box data={elem.data}/></div>
+        })}
       </div>
     </div>
   )

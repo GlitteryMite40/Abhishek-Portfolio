@@ -22,7 +22,7 @@ const Page3 = () => {
     },
     {
       title: "Web & Design",
-      skills: ["HTML", "Figma"]
+      skills: ["React.js", "HTML", "CSS (Tailwind) Basics", "Figma"]
     },
     {
       title: "Video Editing",
@@ -38,22 +38,23 @@ const Page3 = () => {
     }
   ];
   return (
-    <div className="bg-black w-full min-h-screen flex flex-col text-white pt-33 py-12">
-  {/* Added 'mb-12' (margin-bottom) here to create the space */}
-  <div className="text-6xl font-bold px-10 mb-11">
-    Skills
-  </div>
-  
-  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 px-10 gap-6">
-    {skillCategories.map((category, index) => (
-      <Box2 
-        key={index} 
-        title={category.title} 
-        skills={category.skills} 
-      />
-    ))}
-  </div>
-</div>
+    <div className="bg-black w-full min-h-screen flex flex-col text-white pt-28 pb-16">
+      <div className="max-w-7xl mx-auto w-full px-6 sm:px-12 lg:px-24">
+        <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-12 text-left">
+          Skills
+        </h2>
+        
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {skillCategories.map((category, index) => (
+            <Box2 
+              key={index} 
+              title={category.title} 
+              skills={category.skills} 
+            />
+          ))}
+        </div>
+      </div>
+    </div>
   )
 }
 

@@ -44,7 +44,7 @@ const ProfileCard = ({
           : 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)',
         transition: isHovered ? 'transform 0.1s ease-out' : 'transform 0.5s ease-out'
       }}
-      className="relative w-100 h-150 border border-white/50 rounded-2xl shadow-2xl overflow-hidden cursor-pointer group will-change-transform"
+      className="relative w-full max-w-[340px] sm:max-w-[400px] h-[500px] sm:h-[600px] border border-white/50 rounded-2xl shadow-2xl overflow-hidden cursor-pointer group will-change-transform"
     >
       <img
         src={avatarUrl}

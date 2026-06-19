@@ -68,10 +68,9 @@ const Page5 = () => {
   ];
 
   return (
-   <div className="pt-20">
-     <div className="min-h-screen bg-black p-8 md:p-16 lg:p-24 font-sans text-white selection:bg-white/20">
-      <div className="max-w-7xl mx-auto">
-        <h2 className="text-3xl md:text-5xl font-bold text-white mb-12 tracking-wide">
+    <div className="bg-black w-full min-h-screen flex flex-col text-white pt-28 pb-16">
+      <div className="max-w-7xl mx-auto w-full px-6 sm:px-12 lg:px-24">
+        <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-12 tracking-wide text-left">
           Projects
         </h2>
 
@@ -88,7 +87,6 @@ const Page5 = () => {
         </div>
       </div>
     </div>
-   </div>
   );
 };
 

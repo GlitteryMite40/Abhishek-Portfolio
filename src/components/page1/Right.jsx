@@ -4,7 +4,7 @@ import ProfileCard from '../ProfileCard'
 
 const Right = () => {
   return (
-    <div className='ps-30 pt-5 pb-10 w-200 bg-black h-full flex items-center justify-center overflow-hidden'>
+    <div className='w-full lg:w-[45%] bg-black flex items-center justify-center py-6 lg:py-0 overflow-hidden'>
       <ProfileCard
         avatarUrl={Abhishek}
         name="Abhishek"

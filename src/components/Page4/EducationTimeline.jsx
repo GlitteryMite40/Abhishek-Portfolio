@@ -51,15 +51,15 @@ const EducationTimeline = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-black p-8 md:p-16 lg:p-24 font-sans text-white selection:bg-white/10">
+    <div className="min-h-screen bg-black px-6 py-24 sm:px-12 lg:px-24 font-sans text-white selection:bg-white/10">
       <div className="max-w-7xl mx-auto">
-        <h2 className="text-3xl md:text-4xl font-bold text-white mb-16 tracking-wide text-center">
+        <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-16 tracking-wide text-center lg:text-left">
           Education Journey
         </h2>
 
         <div className="relative">
           {/* Horizontal connecting line (visually connects icons) */}
-          <div className="absolute left-12ht-[3rem] top-6 h-px bg-white/20 z-0 hidden lg:block"></div>
+          <div className="absolute left-[12.5%] right-[12.5%] top-6 h-px bg-white/20 z-0 hidden lg:block"></div>
 
           {/* Use flex-col for mobile and flex-row for larger screens */}
           <div className="flex flex-col lg:flex-row items-center lg:items-start lg:space-x-8 space-y-12 lg:space-y-0">
