@@ -1,5 +1,5 @@
 %PDF-1.3
-%ºß¬à
+%ï¿½ß¬ï¿½
 3 0 obj
 <</Type /Page
 /Parent 1 0 R
@@ -135,7 +135,7 @@ BT
 12.6499999999999986 TL
 0.471 0.51 0.569 rg
 122.2189763779527567 507.4018110236219741 Td
-( — G.V.M's K.G. & Primary School  \(Completed\)) Tj
+(  : G.V.M's K.G. & Primary School  \(Completed\)) Tj
 ET
 BT
 /F2 11 Tf
@@ -149,7 +149,7 @@ BT
 12.6499999999999986 TL
 0.471 0.51 0.569 rg
 133.1089763779527573 487.559291338582625 Td
-( — A. J. De Almeida High School  \(Completed\)) Tj
+( : A. J. De Almeida High School  \(Completed\)) Tj
 ET
 BT
 /F2 11 Tf
@@ -163,7 +163,7 @@ BT
 12.6499999999999986 TL
 0.471 0.51 0.569 rg
 176.2289763779527902 467.716771653543276 Td
-( — GVM's Adarsh Higher Secondary School  \(Completed\)) Tj
+(  : GVM's Adarsh Higher Secondary School  \(Completed\)) Tj
 ET
 BT
 /F2 11 Tf
@@ -177,7 +177,7 @@ BT
 12.6499999999999986 TL
 0.471 0.51 0.569 rg
 181.0689763779528221 447.8742519685038701 Td
-( — Padre Conceicao College of Engineering  \(1st Year - Currently Pursuing\)) Tj
+(   : Padre Conceicao College of Engineering  \(1st Year - Currently Pursuing\)) Tj
 ET
 BT
 /F2 14 Tf
@@ -245,7 +245,7 @@ BT
 12.6499999999999986 TL
 0.196 0.216 0.255 rg
 170.0787401574803255 331.6537795275589815 Td
-(HTML, Figma) Tj
+(HTML, Figma, React.js, CSS(tailwind)) Tj
 ET
 BT
 /F2 11 Tf
@@ -393,14 +393,14 @@ BT
 12.6499999999999986 TL
 0.196 0.216 0.255 rg
 62.3622047244094517 771.0238582677164914 Td
-(Arduino-powered race bot developed for inter-college robotics competitions.) Tj
+(Race bot developed for inter-college robotics competitions.) Tj
 ET
 BT
 /F1 9 Tf
 10.3499999999999996 TL
 0.118 0.235 0.627 rg
 62.3622047244094517 756.8506299212598378 Td
-(Tech: Arduino, Circuit Design, C) Tj
+(Tech: Circuit Design) Tj
 ET
 BT
 /F2 11 Tf
